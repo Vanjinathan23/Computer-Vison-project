@@ -47,30 +47,7 @@ Upload a CCTV video, and the system:
 
 No Python installation needed. No Jupyter notebook. Just a browser.
 
----
 
-## 🎓 Academic Context
-
-| Field | Details |
-|---|---|
-| **Institute** | Adani Institute of Digital Technology Management (AIDTM), Ahmedabad |
-| **Programme** | PGDM — Artificial Intelligence & Data Science |
-| **Course** | Computer Vision Project (Trimester 3) |
-| **Mentor** | **Mr. Chintan Patel** |
-
----
-
-## 👥 Team 9
-
-| # | Name |
-|---|---|
-| 1 | _Rutvik Prajapati_ |
-| 2 | _Prarthi Patel_ |
-| 3 | _Siddharth Hakani_ |
-| 4 | _Dhruv Patel_ |
-| 5 | _Heril Shah_ |
-
----
 
 ## 🏭 Target Industries
 
